@@ -114,4 +114,27 @@ p {
   transition: all linear 0.8ms;
 }
 /* BANNER PART END  */
+/* ABOUT PART START  */
 
+#aboutpart {
+  /* margin: 0 auto; */
+  padding: 100px 0px;
+
+}
+.aboutpart {
+  background: #E8ECEA;
+  padding: 155px 130px;
+  border-radius: 30px;
+  text-align: center;
+}
+.aboutpart h3{
+    font-size: 35px;
+    color: #181818;
+    font-weight: 700;
+}
+.aboutpart p{
+    font-size: 18px;
+    color: #757575;
+    font-weight: 400;
+}
+/* ABOUT PART END  */
