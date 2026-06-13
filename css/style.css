@@ -119,22 +119,50 @@ p {
 #aboutpart {
   /* margin: 0 auto; */
   padding: 100px 0px;
-
 }
 .aboutpart {
-  background: #E8ECEA;
+  background: #e8ecea;
   padding: 155px 130px;
   border-radius: 30px;
   text-align: center;
+  
 }
-.aboutpart h3{
-    font-size: 35px;
-    color: #181818;
-    font-weight: 700;
+.aboutpart h3 {
+  font-size: 35px;
+  color: #181818;
+  font-weight: 700;
+  padding-bottom: 20px;
 }
-.aboutpart p{
-    font-size: 18px;
-    color: #757575;
+.aboutpart p {
+  font-size: 18px;
+  color: #757575;
+  font-weight: 400;
+  padding: 0px 40px;
+  line-height: 30px;
+}
+.item{
+display: flex;
+justify-content: space-between;
+margin-top: 20px;
+padding-bottom: 10px;
+}
+.infoitem{
+    text-align: center;
+}
+.infoitem h4{
     font-weight: 400;
+    font-size: 20px;
+    color: #757575;
 }
+.infoitem h3{
+    font-weight: 700;
+    font-size: 20px;
+    color: #181818;
+}
+
+
+
+
+
+
 /* ABOUT PART END  */
