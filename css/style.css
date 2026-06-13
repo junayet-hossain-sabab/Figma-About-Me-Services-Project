@@ -125,7 +125,6 @@ p {
   padding: 155px 130px;
   border-radius: 30px;
   text-align: center;
-  
 }
 .aboutpart h3 {
   font-size: 35px;
@@ -140,29 +139,40 @@ p {
   padding: 0px 40px;
   line-height: 30px;
 }
-.item{
-display: flex;
-justify-content: space-between;
-margin-top: 20px;
-padding-bottom: 10px;
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-bottom: 10px;
 }
-.infoitem{
-    text-align: center;
+.infoitem {
+  text-align: center;
 }
-.infoitem h4{
-    font-weight: 400;
-    font-size: 20px;
-    color: #757575;
+.infoitem h4 {
+  font-weight: 400;
+  font-size: 20px;
+  color: #757575;
 }
-.infoitem h3{
-    font-weight: 700;
-    font-size: 20px;
-    color: #181818;
+.infoitem h3 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #181818;
 }
-
-
-
-
-
 
 /* ABOUT PART END  */
+
+/* SECTION PART START  */
+#servicepart {
+  padding: 100px 0px;
+}
+.serviceitem{
+    padding: 30px;
+    background: teal;
+    display: flex;
+    justify-content: space-between;
+    width: 22;
+}
+.serviceitempart{
+    /* display: flex; */
+}
+/* SECTION PART END  */
